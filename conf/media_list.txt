@@ -1,0 +1,13 @@
+# 前台温和限制：小说、短视频、短剧、影音
+com.kuangxiangciweimao.novel
+com.ss.android.ugc.aweme
+com.ss.android.ugc.aweme.lite
+com.smile.gifmaker
+com.kuaishou.kuaishoulite
+com.lemon.lvoverseas
+com.tencent.qqlive
+com.youku.phone
+com.iqiyi
+com.dragon.read
+com.tencent.qqreader
+com.km.reader

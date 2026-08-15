@@ -1,0 +1,7 @@
+id=walt_mi14_sg8g3
+name=A-骁龙8Gen3 WALT调度优化｜小米14
+version=1
+versionCode=1
+author=TheBUGMUXI
+description=[模式：WALT √]【小米14 / 骁龙8 Gen3｜Magisk/KernelSU通用】原生WALT调频器，兼顾流畅与响应速度，CPU+GPU均衡限频，压制SOC峰值高温，自动清理第三方温控/调度模块冲突，短视频/小说前台温和降频省电，后台应用算力限制，外置黑白名单，息屏自动进入深度省电模式，运行日志记录，扫描周期120秒，卸载自动清理全部外置残留。
+support=false

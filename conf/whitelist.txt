@@ -1,0 +1,7 @@
+# 白名单：完全不受功耗限制，一行一个包名
+# 游戏、导航、谷歌服务建议放入
+com.tencent.tmgp.sgame
+com.miHoYo.GenshinImpact
+com.autonavi.minimap
+com.google.android.gms
+com.android.vending

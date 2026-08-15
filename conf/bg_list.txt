@@ -1,0 +1,7 @@
+# 后台严格限制常驻APP
+com.tencent.mm
+com.tencent.mobileqq
+com.alibaba.wireless
+com.taobao.taobao
+com.pinduoduo.com
+com.android.chrome
